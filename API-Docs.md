@@ -16,9 +16,9 @@ The following are all allowable params for `/comments` (we also allow combinatio
        - `year`
 - `/comments?project_id=__`:  will return `total_count` of comments for given `project_id`/s. We can search by multiple projects. <br/>
 (Eg. `/comments?project_id=1,2`. Note that `project_id`s are separated by ,.) <br/>
-**NOTE:** that when searching by multiple projects, ERAS will not break up counts by project, but rather total it up. (Same thing with user_id/s for counting comments and workflow_id/s for counting classifications)
-- `/comments?user_id=` :  will return total_count of comments for given user_id/s. Similar to ?project_id but with users.
--- NOTE: this callout by user_id does not require any authorizations. Reasoning behind this is that all comments are viewable in Talk anyway. Simpler implementation and I would expect not many people will be utilizing this callout as much as /classifications
+**NOTE:** that when searching by multiple projects, ERAS will not break up counts by project, but rather total it up. (Same thing with `user_id`/s for counting comments and `workflow_id`/s for counting classifications)
+- `/comments?user_id=` :  will return `total_count` of comments for given `user_id`/s. Similar to `?project_id` but with users. <br/>
+**NOTE:** this callout by `user_id` does not require any authorizations. Reasoning behind this is that all comments are viewable in Talk anyway. In this way, we get a simpler implementation. 
 
 ## /classifications
 
