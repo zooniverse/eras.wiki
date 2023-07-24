@@ -22,6 +22,16 @@ The following are all allowable params for `/comments` (we also allow combinatio
 
 ## /classifications
 
+- `/classifications`  => will return `total_count` of classifications of all time
+- `/classifications?start_date=&end_date=` => returns `total_count` of classifications between that date range (you can also just have `start_date` or just have `end_date`
+- `/classifications?period=day` => will return `total_count` of classifications of all time and breakdown of classification count bucketed by `period`. Period only allows `day`, `week`, `month`, `year` as allowed buckets. 
+- `/classifications?workflow_id=` => will return `total_count` of classifications for given workflow_id/workflow_ids. Can search by multiple workflows. <br/>
+(Eg. `/classifications?workflow_id=1,2` workflow_ids separated by `,`.) <br/>
+  - **But note that when searching by multiple workflows, ERAS will not break up counts by workflow but rather total it up.**. <br/>
+  - _For simplicity sake, we do not allow search by BOTH `workflow_id` and `project_id`, mainly to save a check to Panoptes to see if workflow/s belong to project/s (i.e. a callout to `/classifications?workflow_id=1,2&project_id=3` is **NOT** valid. Either search by `workflow_id` or `project_id`)_
+- `/classifications?project_id=` => will return `total_count` of classifications for given `project_id`/s. Similar to ?workflow_id but this time with projects.
+
+
 ## /classifications/:user_id
 
 ## /classifications/:user_group_id
