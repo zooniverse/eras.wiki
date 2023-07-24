@@ -1,6 +1,6 @@
 # Main Routes
-- `/comments`
-- `/classifications`
+- [`/comments`](https://github.com/zooniverse/eras/wiki/API-Docs#comments)
+- [`/classifications`](https://github.com/zooniverse/eras/wiki/API-Docs/#classifications)
 - `/classifications/:user_id`
 - `/classifications/:user_group_id`
 
