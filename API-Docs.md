@@ -1,8 +1,8 @@
 # Main Routes
 - [`/comments`](https://github.com/zooniverse/eras/wiki/API-Docs#comments)
-- [`/classifications`](https://github.com/zooniverse/eras/wiki/API-Docs/#classifications)
+- [`/classifications`](https://github.com/zooniverse/eras/wiki/API-Docs#classifications)
 - [`/classifications/:user_id`](#classificationsuser_id)
-- `/classifications/:user_group_id`
+- [`/classifications/:user_group_id`](#classificationsuser_group_id)
 
 ## /comments
 The following are all allowable params for `/comments` (we also allow combinations of params in order for our users/clients to view more detailed responses depending on what they query). Callout examples and responses can be found [here](https://github.com/zooniverse/eras/wiki/API-Callout-Examples)
