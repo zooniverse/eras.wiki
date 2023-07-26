@@ -1,8 +1,8 @@
 # Main Routes
 - [`/comments`](https://github.com/zooniverse/eras/wiki/API-Docs#comments)
 - [`/classifications`](https://github.com/zooniverse/eras/wiki/API-Docs#classifications)
-- [`/classifications/:user_id`](#classificationsuser_id)
-- [`/classifications/:user_group_id`](#classificationsuser_group_id)
+- [`/classifications/users/:id`](#classificationsusersid)
+- [`/classifications/user_groups/:id`](#classificationsuser_groupsid)
 
 
 ***
@@ -39,8 +39,8 @@ Period only allows `day`, `week`, `month`, `year` as allowed buckets.
 ***
 
 ## Authenticated Routes (Authorization Header required) 
-
-### /classifications/:user_id
+The following routes need an `Authorization` header when making the request to see if the requesting user has access to query stats via the endpoint. 
+### /classifications/users/:id
 - `/classifications/users/:id` => will return `total_count` of classifications done by the user
 - `/classifications/users/:id?start_date=__&end_date=__` => returns `total_count` of classifications done by that user between that date range (you can also just query by just `start_date` or just `end_date`)
 - `/classifications/users/:id?period=day` => will return `total_count` of classifications done by user with id `:id` of all time and the breakdown of comment counts bucketed by the period (this breakdown lives in `data` attribute of response). <br/>
@@ -53,4 +53,9 @@ Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
 -  `/classifications/users/:id?top_contributions=N` => will return `top_project_contributions` (which is the top N [N an integer] projects  that the user (with id `:id`) has contributed most to). And will also return the number of `unique_project_contributions` the user has contributed to. <br/>
      - **NOTE: cannot search `top_contributions` and query by `project/s` or `workflow/s`**
 
-### /classifications/:user_group_id
+#### Authorization Policy for `/classifications/users/:user_id`
+Fairly simple authorization, the querying user either has to be a <br/>
+- querying his/her/their own stats 
+- or a Panoptes admin
+
+### /classifications/user_groups/:id
