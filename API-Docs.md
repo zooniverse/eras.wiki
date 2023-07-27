@@ -50,8 +50,8 @@ Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
     - **But note that when searching by multiple workflows/projects, ERAS will not break up counts by workflow/project but rather totalw it up.**
 - `/classifications/users/:id?time_spent=true` => will return total `time_spent` of user classification contributions. <br/>
     - (Total time spent in **seconds** the user has spent on classifications)
--  `/classifications/users/:id?top_contributions=N` => will return `top_project_contributions` (which is the top N [N an integer] projects  that the user (with id `:id`) has contributed most to). And will also return the number of `unique_project_contributions` the user has contributed to. <br/>
-     - **NOTE: cannot search `top_contributions` and query by `project/s` or `workflow/s`**
+-  `/classifications/users/:id?project_contributions=true` => will return `project_contributions` (which is a list of project_ids and counts per project that the user (with id `:id`) has contributed most to; IN order of most contributed). And will also return the number of `unique_project_contributions` the user has contributed to. <br/>
+     - **NOTE: cannot search `project_contributions` and query by `project/s` or `workflow/s`**
 
 #### Authorization Policy for `/classifications/users/:user_id`
 Fairly simple authorization, the querying user either has to be a <br/>
