@@ -68,6 +68,8 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&user_id=1
 }
 ```
 
+# Querying Classification Stats
+
 ## /classifications
 
 ## /classifications/users/:id
