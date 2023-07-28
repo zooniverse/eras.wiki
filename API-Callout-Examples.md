@@ -20,19 +20,25 @@ None
 ```
 ## query to get count of all comments of all time
 GET https://eras-staging.zooniverse.org/comments 
+```
 
+```
 ## query to get count of all comments relating to Project with id 1
 GET https://eras-staging.zooniverse.org/comments?project_id=1
-
+```
+```
 ## query to get count of all comments relating to Projects with ids 1 or 2
 GET https://eras-staging.zooniverse.org/comments?project_id=1,2  
-
+```
+```
 ## query to get count of all comments created by User with id 1
 GET https://eras-staging.zooniverse.org/comments?user_id=1
-
+```
+```
 ## query to get count of all comments of all time bucketed by week 
 GET https://eras-staging.zooniverse.org/comments?period=week
-
+```
+```
 ## query to get count of all comments relating to Project with id 1 and created by User with id 1  
 GET https://eras-staging.zooniverse.org/comments?project_id=1&user_id=1
 ```
