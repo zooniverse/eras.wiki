@@ -1,1 +1,7 @@
-TODO: Examples
+## /comments
+
+## /classifications
+
+## /classifications/users/:id
+
+## /classifications/user_groups/:id
