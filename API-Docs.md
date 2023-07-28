@@ -53,7 +53,7 @@ Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
 -  `/classifications/users/:id?project_contributions=true` => will return `project_contributions` (which is a list of project_ids and counts per project that the user (with id `:id`) has contributed most to; IN order of most contributed). <br/>
      - **NOTE: cannot search `project_contributions` and query by `project/s` or `workflow/s`**
 
-#### Authorization Policy for `/classifications/users/:user_id`
+#### Authorization Policy for `/classifications/users/:id`
 Fairly simple authorization, the querying user either has to be a <br/>
 - querying his/her/their own stats 
 - or a Panoptes admin
