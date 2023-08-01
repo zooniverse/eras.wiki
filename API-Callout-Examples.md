@@ -207,5 +207,21 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&top_contributors=1
 }
 ```
 
+- When `top_contributors` is a param 
+```
+{
+   "total_count": 3,
+   "time_spent": 348,
+   "active_users": 1,
+   "top_contributors": [
+                        {
+                          "user_id": 2294610,
+                          "count": 3
+                        }
+                       ]
+}
+```
+
+
 
 ### Example Response/s (When `individual_stats_breakdown=true`)
