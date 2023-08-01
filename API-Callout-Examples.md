@@ -84,6 +84,8 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&user_id=1
 
 ### Authentication
 _Authorization Header Required_
+### Authorizations
+TODO! 
 ### URL
 `GET /classifications/user_groups/:id` (where `:id` is the `id` of the user_group one wants to query)
 ### Request Parameters
