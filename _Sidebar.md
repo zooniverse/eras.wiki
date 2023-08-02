@@ -4,4 +4,6 @@
 # API Documentation
 [Routes and Params](https://github.com/zooniverse/eras/wiki/API-Docs) <br/>
 [Examples](https://github.com/zooniverse/eras/wiki/API-Callout-Examples) <br/>
-[Troubleshooting](https://github.com/zooniverse/eras/wiki/Troubleshooting)
+[Troubleshooting](https://github.com/zooniverse/eras/wiki/Troubleshooting) <br/>
+Tables <br/>
+Continuous Aggregates <br/>
