@@ -294,7 +294,7 @@ TODO!
 | Parameter        | Type           | Description  | Required?
 | ------------- |:-------------:| :-----:|:-----:|
 | project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
-| workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) <br/>   _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ |   ID/s of a Panoptes Workflow | No |
+| workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) |   ID/s of a Panoptes Workflow <br/>    _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
 | start_date| string of Date Format      |  Starting date of classifications you want to query from | No |
 | end_date| string of Date Format       |  Ending date range of classifications you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No |
