@@ -76,11 +76,83 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&user_id=1
 
 # Querying Classification Stats
 
-## /classifications
+# /classifications
 
-## /classifications/users/:id
+### Authentication
+None
+### URL
+`GET /classifications`
 
-## /classifications/user_groups/:id
+### Request Parameters
+| Parameter        | Type           | Description  | Required?
+| ------------- |:-------------:| :-----:|:-----:|
+| project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT query by both project_id/s AND workflow_id/s)**_ | No |
+| workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) |   ID/s of a Panoptes workflow <br/>   _**(NOTE: We do NOT query by both project_id/s AND workflow_id/s)**_ | No |
+| start_date| string of Date Format      |  Starting date of comments you want to query from | No |
+| end_date| string of Date Format       |  Ending date range of comments you want to query from   | No |
+| period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No
+
+### Example Request/s 
+
+```
+## query to get total_count of classifications of all time 
+GET https://eras-staging.zooniverse.org/classifications
+```
+
+```
+## query to get count of all classifications relating to Project with id 1
+GET https://eras-staging.zooniverse.org/classifications?project_id=1
+```
+```
+## query to get count of all classifications relating to Projects with ids 1 or 2
+GET https://eras-staging.zooniverse.org/classifications?project_id=1,2  
+```
+```
+## query to get count of all classifications created by Workflow with id 1
+GET https://eras-staging.zooniverse.org/classifications?workflow_id=1
+```
+```
+## query to get count of all classifications of all time bucketed by week 
+GET https://eras-staging.zooniverse.org/classifications?period=week
+```
+
+### Response Parameters
+
+
+| Parameter        | Type     | Description  |
+| :-------------: |:-------------:| :---------:|
+| total_count | integer | Total count of classifications given request parameters | 
+| data | array | Only returned when `period` is a request parameter. This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`
+
+### Example Response/s
+
+```
+{
+	"total_count": 4123
+}
+```
+
+- When `period` is a request param
+```
+{
+	"total_count": 4123,
+	"data": [
+		{
+                       "period": "2023-05-27T00:00:00Z",
+			"count": 4000,
+                 },
+		{
+			"period": "2023-05-28T00:00:00Z",
+			"count": 123
+                }
+	]
+}
+```
+
+
+# /classifications/users/:id
+
+# /classifications/user_groups/:id
 
 ### Authentication
 _Authorization Header Required_
@@ -91,8 +163,8 @@ TODO!
 ### Request Parameters
 | Parameter        | Type           | Description  | Required?
 | ------------- |:-------------:| :-----:|:-----:|
-| project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/> _(NOTE: One cannot query by both project_id/s AND workflow_id/s)_ | No |
-| workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) <br/> |   ID/s of a Panoptes Workflow | No |
+| project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT query by both project_id/s AND workflow_id/s)**_ | No |
+| workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) <br/>   _**(NOTE: We do NOT query by both project_id/s AND workflow_id/s)**_ |   ID/s of a Panoptes Workflow | No |
 | start_date| string of Date Format      |  Starting date of classifications you want to query from | No |
 | end_date| string of Date Format       |  Ending date range of classifications you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No |
