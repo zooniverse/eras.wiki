@@ -176,9 +176,45 @@ Fairly simple authorization, the querying user either has to be a
 
 ### Example Request/s 
 
+```
+## query to get total_count of classifications of all time for user with id 1
+GET https://eras-staging.zooniverse.org/classifications/users/1
+```
+
+```
+## query to get count of all classifications for user with id 1 relating to Project with id 1
+GET https://eras-staging.zooniverse.org/classifications/users/1?project_id=1
+```
+```
+## query to get count of all classifications for user with id 1 relating to Projects with ids 1 or 2
+GET https://eras-staging.zooniverse.org/classifications/users/1?project_id=1,2  
+```
+```
+## query to get count of all classifications for user with id 1 created by Workflow with id 1
+GET https://eras-staging.zooniverse.org/classifications/users/1?workflow_id=1
+```
+```
+## query to get count of all classifications of user with id 1 of all time bucketed by week 
+GET https://eras-staging.zooniverse.org/classifications/users/1?period=week
+```
+
+```
+## query to get total_count and total time_spent (IN SECONDS) of all classifications of user with id 1
+GET https://eras-staging.zooniverse.org/classifications/users/1?time_spent=true
+```
+
+```
+## query to get total_count and project_contributions (and counts per project) of all classifications of user with id 1
+GET https://eras-staging.zooniverse.org/classifications/users/1?project_contributions=true
+```
+
 ### Response Parameters
 | Parameter        | Type     | Description  |
 | :-------------: |:-------------:| :---------:|
+| total_count | integer | Total count of classifications of queried user given request parameters | 
+| time_spent | float | Total session time _**IN SECONDS**_ of total classifications of user <br/> **Only in response if we have request params `time_spent=true`**|
+| project_contributions | array | Array of all project contributions (project_id and count) of user given request parameters. <br/> If project_id or workflow_id is a parameter, response will NOT include project_contributions <br/> **Only in response if we have `project_contributions=true` in request params** |
+| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer, "session_time": float}`
 
 ### Example Response/s
 
@@ -236,7 +272,7 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&top_contributors=1
 | time_spent | float | Total session time _**IN SECONDS**_ of total classifications of user group|
 | active_users | integer | Total active users (users who have made a classification given request parameters) of user group|
 | project_contributions | array | Array of all project contributions (project_id and count) of user group given request parameters. <br/> If project_id or workflow_id is a parameter, response will NOT include project_contributions |
-| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer, "session_time": float}`
+| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer}`
 
 ### Response Parameters (When `individual_stats_breakdown=true`)
 | Parameter        | Type     | Description  |
