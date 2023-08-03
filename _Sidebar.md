@@ -5,5 +5,5 @@
 [Routes and Params](https://github.com/zooniverse/eras/wiki/API-Docs) <br/>
 [Examples](https://github.com/zooniverse/eras/wiki/API-Callout-Examples) <br/>
 [Troubleshooting](https://github.com/zooniverse/eras/wiki/Troubleshooting) <br/>
-Tables <br/>
+Data Tables <br/>
 Continuous Aggregates <br/>
