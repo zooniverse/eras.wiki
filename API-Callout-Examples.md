@@ -214,7 +214,7 @@ GET https://eras-staging.zooniverse.org/classifications/users/1?project_contribu
 | total_count | integer | Total count of classifications of queried user given request parameters | 
 | time_spent | float | Total session time _**IN SECONDS**_ of total classifications of user <br/> **Only in response if we have request params `time_spent=true`**|
 | project_contributions | array | Array of all project contributions (project_id and count) of user given request parameters. <br/> If project_id or workflow_id is a parameter, response will NOT include project_contributions <br/> **Only in response if we have `project_contributions=true` in request params** |
-| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer, "session_time": float}`
+| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer}`
 
 ### Example Response/s
 
@@ -272,7 +272,7 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&top_contributors=1
 | time_spent | float | Total session time _**IN SECONDS**_ of total classifications of user group|
 | active_users | integer | Total active users (users who have made a classification given request parameters) of user group|
 | project_contributions | array | Array of all project contributions (project_id and count) of user group given request parameters. <br/> If project_id or workflow_id is a parameter, response will NOT include project_contributions |
-| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer}`
+| data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer, "session_time": float}`
 
 ### Response Parameters (When `individual_stats_breakdown=true`)
 | Parameter        | Type     | Description  |
