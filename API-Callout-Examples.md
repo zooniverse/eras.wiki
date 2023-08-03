@@ -217,6 +217,69 @@ GET https://eras-staging.zooniverse.org/classifications/users/1?project_contribu
 | data | array | Only returned when `period` is a request parameter. <br/> This shows the breakdown of classifications bucketed by `period` that make up the response's `total_count`. <br/> Array of objects that look like `{"period": date, "count": integer}`
 
 ### Example Response/s
+```
+{
+	"total_count": 4123
+}
+```
+
+- When `period` is a request param
+```
+{
+	"total_count": 4123,
+	"data": [
+		{
+                       "period": "2023-05-27T00:00:00Z",
+			"count": 4000,
+                 },
+		{
+			"period": "2023-05-28T00:00:00Z",
+			"count": 123
+                }
+	]
+}
+```
+- When `time_spent=true`
+```
+{
+	"total_count": 4123,
+	"time_spent": 3004
+}
+```
+- When `period=day` and `time_spent=true` is a request param
+```
+{
+	"total_count": 4123,
+        "time_spent": 3004,
+	"data": [
+		{
+                       "period": "2023-05-27T00:00:00Z",
+			"count": 4000,
+                        "session_time": 2004
+                 },
+		{
+			"period": "2023-05-28T00:00:00Z",
+			"count": 123,
+                        "session_time": 1000
+                }
+	]
+}
+```
+
+- When `project_contributions=true`
+
+```
+{
+	"total_count": 4123,
+        "project_contributions": [
+		{ "project_id": 123, "count": 4000 },
+		{ "project_id": 234, "count": 100 },
+                { "project_id": 345, "count": 20 },
+                { "project_id": 456, "count": 3 }
+	]
+}
+```
+
 
 
 # /classifications/user_groups/:id
