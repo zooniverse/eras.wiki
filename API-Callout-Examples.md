@@ -62,15 +62,15 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&user_id=1
 {
 	"total_count": 4123,
 	"data": [
-		{
+		  {
                        "period": "2023-05-27T00:00:00Z",
 			"count": 4000,
-                 },
-		{
+                  },
+		  {
 			"period": "2023-05-28T00:00:00Z",
 			"count": 123
-                }
-	]
+                  }
+	       ]
 }
 ```
 
@@ -137,14 +137,14 @@ GET https://eras-staging.zooniverse.org/classifications?period=week
 {
 	"total_count": 4123,
 	"data": [
-		{
+		  {
                        "period": "2023-05-27T00:00:00Z",
 			"count": 4000,
-                 },
-		{
+                  },
+		  {
 			"period": "2023-05-28T00:00:00Z",
 			"count": 123
-                }
+                  }
 	]
 }
 ```
