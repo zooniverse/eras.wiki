@@ -151,6 +151,37 @@ GET https://eras-staging.zooniverse.org/classifications?period=week
 
 
 # /classifications/users/:id
+### Authentication
+_Authorization Header Required_
+### Authorizations
+
+Fairly simple authorization, the querying user either has to be a
+
+- querying his/her/their own stats
+- or a Panoptes admin
+
+### URL
+`GET /classifications/users/:id` (where `:id` is the `id` of the user one wants to query)
+
+### Request Parameters
+| Parameter        | Type           | Description  | Required?
+| ------------- |:-------------:| :-----:|:-----:|
+| project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT query by both project_id/s AND workflow_id/s)**_ | No |
+| workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) |   ID/s of a Panoptes workflow <br/>   _**(NOTE: We do NOT query by both project_id/s AND workflow_id/s)**_ | No |
+| start_date| string of Date Format      |  Starting date of comments you want to query from | No |
+| end_date| string of Date Format       |  Ending date range of comments you want to query from   | No |
+| period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No |
+| time_spent | boolean    |  Boolean that dictates whether to show total time spent for user | No |
+| project_contributions | boolean    |  Boolean that dictates whether to show all project_contributions (and counts per project) of the user  | No |
+
+### Example Request/s 
+
+### Response Parameters
+| Parameter        | Type     | Description  |
+| :-------------: |:-------------:| :---------:|
+
+### Example Response/s
+
 
 # /classifications/user_groups/:id
 
