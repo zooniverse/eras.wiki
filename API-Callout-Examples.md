@@ -346,25 +346,29 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&top_contributors=1
 ### Example Response/s (When `individual_stats_breakdown` is false or not given)
 ```
 {
-  "total_count": 6,
-  "time_spent": 507,
+  "total_count": 12,
+  "time_spent": 71.304,
   "active_users": 1,
   "project_contributions": [
                             {
                               "project_id": 5110,
-                              "count": 3
+                              "count": 9,
+                              "session_time": 41.304
                             },
                             {
                               "project_id": 15698,
                               "count": 1
+                              "session_time": 10
                             },
                             {
                               "project_id": 9908,
-                              "count": 1
+                              "count": 1,
+                              "session_time": 10
                             },
                             {
                               "project_id": 12767,
-                              "count": 1
+                              "count": 1,
+                              "session_time": 10
                             }
                          ]
 }
@@ -379,19 +383,23 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&top_contributors=1
   "project_contributions": [
                             {
                               "project_id": 5110,
-                              "count": 3
+                              "count": 3,
+                              "session_time": 400
                             },
                             {
                               "project_id": 15698,
-                              "count": 1
+                              "count": 1,
+                              "session_time": 50
                             },
                             {
                               "project_id": 9908,
-                              "count": 1
+                              "count": 1,
+                              "session_time": 50
                             },
                             {
                               "project_id": 12767,
                               "count": 1
+                              "session_time": 7
                             }
                          ],
  "data": [
@@ -412,18 +420,45 @@ GET https://eras-staging.zooniverse.org/comments?project_id=1&top_contributors=1
 - When `top_contributors` is a param 
 ```
 {
-   "total_count": 3,
-   "time_spent": 348,
-   "active_users": 1,
-   "top_contributors": [
-                        {
-                          "user_id": 2294610,
-                          "count": 3
-                        }
-                       ]
+  "total_count": 12,
+  "time_spent": 71.304,
+  "active_users": 1,
+  "project_contributions": [
+    {
+      "project_id": 593,
+      "count": 12,
+      "session_time": 71.304
+    }
+  ],
+  "top_contributors": [
+    {
+      "user_id": 1234,
+      "count": 12,
+      "session_time": 71
+    }
+  ]
 }
 ```
 
 
 
 ### Example Response/s (When `individual_stats_breakdown=true`)
+
+```
+{
+  "group_member_stats_breakdown": [
+    {
+      "user_id": 1234,
+      "count": 12,
+      "session_time": 71.304,
+      "project_contributions": [
+        {
+          "project_id": 593,
+          "count": 12,
+          "session_time": 71.304
+        }
+      ]
+    }
+  ]
+}
+```
