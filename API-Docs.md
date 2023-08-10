@@ -11,7 +11,8 @@
 ### /comments
 The following are all allowable params for `/comments` (we also allow combinations of params in order for our users/clients to view more detailed responses depending on what they query). Callout examples and responses can be found [here](https://github.com/zooniverse/eras/wiki/API-Callout-Examples)
 - `/comments` :  will return `total_count` of comments of all time
-- `/comments?start_date=__&end_date=__` : returns `total_count` of comments between that date range (you can also query by just start_date or by just end_date)
+- `/comments?start_date=__&end_date=__` : returns `total_count` of comments between that date range (you can also query by just start_date or by just end_date).
+  - **Must be in format YYYY-MM-DD**
 - `/comments?period=day` : will return `total_count` of comments of all time and the breakdown of comment counts bucketed by the `period` (this breakdown lives in `data` attribute of response). 
   - `period` can either be: 
        - `day`
@@ -28,6 +29,7 @@ The following are all allowable params for `/comments` (we also allow combinatio
 
 - `/classifications`  => will return `total_count` of classifications of all time
 - `/classifications?start_date=&end_date=` => returns `total_count` of classifications between that date range (you can also just have `start_date` or just have `end_date`
+  - **Must be in format YYYY-MM-DD**
 - `/classifications?period=day` => will return `total_count` of classifications of all time and breakdown of classification count bucketed by `period`. (This breakdown lives in `data` attribute of response).<br/>
 Period only allows `day`, `week`, `month`, `year` as allowed buckets. 
 - `/classifications?workflow_id=` => will return `total_count` of classifications for given workflow_id/workflow_ids. Can search by multiple workflows. <br/>
@@ -43,6 +45,7 @@ The following routes need an `Authorization` header when making the request to s
 ### /classifications/users/:id
 - `/classifications/users/:id` => will return `total_count` of classifications done by the user
 - `/classifications/users/:id?start_date=__&end_date=__` => returns `total_count` of classifications done by that user between that date range (you can also just query by just `start_date` or just `end_date`)
+  - **Must be in format YYYY-MM-DD**
 - `/classifications/users/:id?period=day` => will return `total_count` of classifications done by user with id `:id` of all time and the breakdown of comment counts bucketed by the period (this breakdown lives in `data` attribute of response). <br/>
 Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
 - `/classifications/users/:id?project_id=` => will return `total_count` of classifications done by that user with id `:id` and given project_id/s
