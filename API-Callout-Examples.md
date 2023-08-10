@@ -11,8 +11,8 @@ None
 | ------------- |:-------------:| :-----:|:-----:|
 | project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project | No |
 | user_id      | integer (or integers separated by , if querying for multiple user_id/s) |   ID/s of a Panoptes User | No |
-| start_date| string of Date Format      |  Starting date of comments you want to query from | No |
-| end_date| string of Date Format       |  Ending date range of comments you want to query from   | No |
+| start_date| string of Date Format (YYYY-MM-DD)     |  Starting date of comments you want to query from | No |
+| end_date| string of Date Format  (YYYY-MM-DD)     |  Ending date range of comments you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No
 
 ### Example Request/s 
@@ -88,8 +88,8 @@ None
 | ------------- |:-------------:| :-----:|:-----:|
 | project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
 | workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) |   ID/s of a Panoptes workflow <br/>   _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
-| start_date| string of Date Format      |  Starting date of comments you want to query from | No |
-| end_date| string of Date Format       |  Ending date range of comments you want to query from   | No |
+| start_date| string of Date Format  (YYYY-MM-DD)    |  Starting date of comments you want to query from | No |
+| end_date| string of Date Format  (YYYY-MM-DD)     |  Ending date range of comments you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No
 
 ### Example Request/s 
@@ -168,8 +168,8 @@ Fairly simple authorization, the querying user either has to be a
 | ------------- |:-------------:| :-----:|:-----:|
 | project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
 | workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) |   ID/s of a Panoptes workflow <br/>   _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
-| start_date| string of Date Format      |  Starting date of comments you want to query from | No |
-| end_date| string of Date Format       |  Ending date range of comments you want to query from   | No |
+| start_date| string of Date Format   (YYYY-MM-DD)   |  Starting date of comments you want to query from | No |
+| end_date| string of Date Format    (YYYY-MM-DD)   |  Ending date range of comments you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No |
 | time_spent | boolean    |  Boolean that dictates whether to show total time spent for user | No |
 | project_contributions | boolean    |  Boolean that dictates whether to show all project_contributions (and counts per project) of the user  | No |
@@ -295,8 +295,8 @@ TODO!
 | ------------- |:-------------:| :-----:|:-----:|
 | project_id     | integer (or integers separated by , if querying for multiple project_id/s)| ID/s of a Panoptes project <br/>  _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
 | workflow_id      | integer (or integers separated by , if querying for multiple workflow_id/s) |   ID/s of a Panoptes Workflow <br/>    _**(NOTE: We do NOT allow query by both project_id/s AND workflow_id/s)**_ | No |
-| start_date| string of Date Format      |  Starting date of classifications you want to query from | No |
-| end_date| string of Date Format       |  Ending date range of classifications you want to query from   | No |
+| start_date| string of Date Format  (YYYY-MM-DD)    |  Starting date of classifications you want to query from | No |
+| end_date| string of Date Format   (YYYY-MM-DD)    |  Ending date range of classifications you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No |
 | top_contributors | integer  |   Limit that dictates whether response will show top_contributors of user_group and how many| No |
 | individual_stats_breakdown | boolean    |  Boolean that dictates whether to show a stats report vs a roster stats report per individual user of a user group | No |
