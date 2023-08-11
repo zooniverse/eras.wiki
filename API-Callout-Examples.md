@@ -299,7 +299,7 @@ TODO!
 | end_date| string of Date Format   (YYYY-MM-DD)    |  Ending date range of classifications you want to query from   | No |
 | period| string (either day, week, month, year)     |   Time Bucket on how you want to bucket response data | No |
 | top_contributors | integer  |   Limit that dictates whether response will show top_contributors of user_group and how many| No |
-| individual_stats_breakdown | boolean    |  Boolean that dictates whether to show a stats report vs a roster stats report per individual user of a user group | No |
+| individual_stats_breakdown | boolean    |  Boolean that dictates the response to show a roster stats report per each individual user for the user group | No |
 
 ### Example Request/s 
 ```
