@@ -46,7 +46,7 @@ The following routes need an `Authorization` header when making the request to s
 - `/classifications/users/:id` => will return `total_count` of classifications done by the user
 - `/classifications/users/:id?start_date=__&end_date=__` => returns `total_count` of classifications done by that user between that date range (you can also just query by just `start_date` or just `end_date`)
   - **Must be in format YYYY-MM-DD**
-- `/classifications/users/:id?period=day` => will return `total_count` of classifications done by user with id `:id` of all time and the breakdown of comment counts bucketed by the period (this breakdown lives in `data` attribute of response). <br/>
+- `/classifications/users/:id?period=day` => will return `total_count` of classifications done by user with id `:id` of all time and the breakdown of classification counts bucketed by the period (this breakdown lives in `data` attribute of response). <br/>
 Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
 - `/classifications/users/:id?project_id=` => will return `total_count` of classifications done by that user with id `:id` and given project_id/s
 - `/classifications/users/:id?workflow_id=` => will return `total_count` of classifications done by that use with id `:id` and given workflow_id/s <br/>
@@ -62,3 +62,22 @@ Fairly simple authorization, the querying user either has to be a <br/>
 - or a Panoptes admin
 
 ### /classifications/user_groups/:id
+- `/classifications/user_groups/:id` => will return `total_count, time_spent, active_users` and `project_contributions` of classifications done by the user_group
+   - **Note `time_spent` is in seconds**
+- `/classifications/user_groups/:id?start_date=__&end_date=__` => will return `total_count, time_spent, active_users` and `project_contributions` of classifications done by the user_group between that date range (you can also just query by just `start_date` or just `end_date`)
+  - **Must be in format YYYY-MM-DD**
+  - **Note `time_spent` is in seconds**
+- `/classifications/user_groups/:id?period=day` => will return `total_count, time_spent, active_users` and `project_contributions` of classifications done by the user_group and the breakdown of classification counts bucketed by the period (this breakdown lives in `data` attribute of response). <br/>
+  - Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
+  - **Note `time_spent` is in seconds**
+- `/classifications/user_groups/:id?project_id=` => will return `total_count, time_spent, active_users` of classifications done by that user_group with id `:id` and given project_id/s
+  - **Note `time_spent` is in seconds**
+  - **NOTE: `project_contributions` is not in response when querying by `project/s` or `workflow/s`**
+- `/classifications/user_groups/:id?workflow_id=` => will return `total_count, time_spent, active_users` of classifications done by that user_group with id `:id` and given workflow_id/s <br/>
+    - **But note that when searching by multiple workflows/projects, ERAS will not break up counts by workflow/project but rather totalw it up.**
+  - **Note `time_spent` is in seconds**
+  - **NOTE: `project_contributions` is not in response when querying by `project/s` or `workflow/s`**
+- `/classifications/user_groups/:id?top_contributors=N` => will return `total_count, time_spent, active_users` and `project_contributions` as well as the top N `top_contributors` of user_group classification contributions. <br/>
+  - **Note `time_spent` is in seconds**
+-  `/classifications/user_groups/:id?individual_stats_breakdown=true` => will return `group_member_stats_breakdown` (which is a list in descending order (by top contributors) of group members, their individual counts and session times, unique project contributions in descending order of the individual member's project contribution count ). <br/>
+     - **Note `time_spent` is in seconds**
