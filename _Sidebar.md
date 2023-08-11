@@ -7,3 +7,4 @@
 [Troubleshooting](https://github.com/zooniverse/eras/wiki/Troubleshooting) <br/>
 Data Tables <br/>
 Continuous Aggregates <br/>
+Decisions Around Session Time Caps <br/>
