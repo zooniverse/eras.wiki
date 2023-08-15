@@ -1,5 +1,5 @@
 ---
- **Table of Contents of Page**
+ **Routes**
 
 1.  [/comments](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#querying-comments-stats-comments)
 2.  [/classifications](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#classifications)
