@@ -1,3 +1,14 @@
+---
+ **Table of Contents of Page**
+
+1.  [/comments](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#querying-comments-stats-comments)
+2.  [/classifications](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#classifications)
+3.  [/classifications/users/:id](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#classificationsusersid)
+4.  [/classifications/user_groups/:id](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#classificationsuser_groupsid)
+
+---
+
+
 ## Querying Comments Stats (/comments)
 Querying Comment counts based on provided params. 
 
