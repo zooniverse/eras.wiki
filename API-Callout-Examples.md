@@ -296,7 +296,7 @@ GET https://eras-staging.zooniverse.org/classifications/users/1?project_contribu
 # /classifications/user_groups/:id
 
 ### Authentication
-_Dependent on what you are querying. See below for more info_
+_Dependent on what you are querying. See [below](https://github.com/zooniverse/eras/wiki/API-Callout-Examples#authorizations-1) for more info_
 ### Authorizations
 Permissions are dependent on 3 factors (unless you are a panoptes_admin, then you have full permission):  <br/>
 1) what stats requests you are querying from ERAS (group aggregate stats vs individual stats breakdown),
