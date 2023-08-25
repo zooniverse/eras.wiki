@@ -296,9 +296,39 @@ GET https://eras-staging.zooniverse.org/classifications/users/1?project_contribu
 # /classifications/user_groups/:id
 
 ### Authentication
-_Authorization Header Required_
+_Dependent on what you are querying. See below for more info_
 ### Authorizations
-TODO! 
+Permissions are dependent on 3 factors (unless you are a panoptes_admin, then you have full permission):  <br/>
+1) what stats requests you are querying from ERAS (group aggregate stats vs individual stats breakdown),
+2) the user group's [stats visibility level](https://github.com/zooniverse/eras/wiki/(Panoptes)-User-Groups-Stats-Visibilities), 
+3) and who you are related to the group
+
+#### If you are querying group aggregate stats (i.e. `individual_stats_breakdown` is `false` or not a parameter in your request): 
+- If the user_group's stats visibility level is `public_show_all`
+     * anyone can view these stats (No auth required)
+- If the user_group's stats visibility level is `public_agg_show_ind_if_member`
+     * anyone can view these stats (No auth required)
+- If the user_group's stats visibility level is `public_agg_only`
+     * anyone can view these stats (No auth required)
+- If the user_group's stats visibility level is `private_show_agg_and_ind`
+     * querying user is either a **group_admin** or a **group_member** (Auth required)
+- If the user_group's stats visibility level is `private_agg_only`
+     * querying user is either a **group_admin** or a **group_member** (Auth required) 
+
+#### If you are querying individual stats breakdown (i.e. `individual_stats_breakdown` is `true`): 
+- If the user_group's stats visibility level is `public_show_all`
+     * anyone can view these stats (No auth required)
+- If the user_group's stats visibility level is `public_agg_show_ind_if_member`
+     * Only **group_members** and **group_admins** can see these stats (Auth required) 
+- If the user_group's stats visibility level is `public_agg_only`
+     * querying user is a **group_admin** (Auth required)
+- If the user_group's stats visibility level is `private_show_agg_and_ind`
+     * querying user is either a **group_admin** or a **group_member** (Auth required)
+- If the user_group's stats visibility level is `private_agg_only`
+     * querying user is either a **group_admin** (Auth required) 
+
+
+
 ### URL
 `GET /classifications/user_groups/:id` (where `:id` is the `id` of the user_group one wants to query)
 ### Request Parameters
