@@ -16,4 +16,7 @@ Enhanced Running Average Stats Service
 Zooniverse's Stats Service Measuring Volunteer Effort and Contribution.
 
 ## Technologies Used
-TODO!
+* [TimescaleDB](https://docs.timescale.com/) Features
+     * [Hypertables](https://docs.timescale.com/use-timescale/latest/hypertables/about-hypertables/)
+     * [Continuous Aggregates](https://docs.timescale.com/use-timescale/latest/continuous-aggregates/)
+* [Composite Primary Keys](https://github.com/composite-primary-keys/composite_primary_keys)
