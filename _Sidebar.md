@@ -1,6 +1,6 @@
 # Overview
 [Home](https://github.com/zooniverse/eras/wiki) <br/>
-[User Groups Stats Visibility Levels](https://github.com/zooniverse/eras/wiki/(Panoptes)-User-Groups-Stats-Visibilities)
+[User Groups Stats Visibility Levels](https://github.com/zooniverse/eras/wiki/(Panoptes)-User-Groups-Stats-Visibilities) <br/>
 [Data Tables](https://github.com/zooniverse/eras/wiki/Data-Tables) <br/>
 Continuous Aggregates <br/>
 Decisions Around Session Time Caps <br/>
