@@ -4,6 +4,7 @@
     * [Home](https://github.com/zooniverse/eras/wiki)
     * [User Group Stats Visibility Levels](https://github.com/zooniverse/eras/wiki/(Panoptes)-User-Groups-Stats-Visibilities)
     * [Data Tables](https://github.com/zooniverse/eras/wiki/Data-Tables)
+    * [Mappings from Source Tables to ERAS](https://github.com/zooniverse/eras/wiki/Mappings-from-Source-Tables-to-ERAS)
 * **API Documentation**
     * [API Callout Examples](https://github.com/zooniverse/eras/wiki/API-Callout-Examples)
     * [Routes and Params](https://github.com/zooniverse/eras/wiki/API-Docs)
