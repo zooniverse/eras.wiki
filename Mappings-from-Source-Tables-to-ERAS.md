@@ -1,3 +1,11 @@
+---
+**Mappings**
+1. [Talk Comment to ERAS Comment_Event](https://github.com/zooniverse/eras/wiki/Mappings-from-Source-Tables-to-ERAS#talk-comment-to-eras-comment_event)
+2. [Panoptes Classification to ERAS Classification_Event](https://github.com/zooniverse/eras/wiki/Mappings-from-Source-Tables-to-ERAS#panoptes-classification-to-eras-classification_event)
+3. [Panoptes Classification to ERAS Classification_User_Group](https://github.com/zooniverse/eras/wiki/Mappings-from-Source-Tables-to-ERAS#panoptes-classification-to-eras-classification_user_group)
+
+---
+
 # Talk Comment to ERAS Comment_Event
 ![Talk Comment to ERAS comment_event](https://docs.google.com/drawings/d/1NR9q0NFSJVhWz33X2cwh5dMAW7ZHrXklghAmL9jkZLE/export/png)
 
