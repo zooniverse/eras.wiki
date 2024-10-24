@@ -55,6 +55,7 @@ Period can either be `day`, `week`, `month`, or `year` as allowed buckets.
     - (Total time spent in **seconds** the user has spent on classifications)
 -  `/classifications/users/:id?project_contributions=true` => will return `project_contributions` (which is a list of project_ids and counts per project that the user (with id `:id`) has contributed most to; IN order of most contributed). <br/>
      - **NOTE: cannot search `project_contributions` and query by `project/s` or `workflow/s`**
+- `/classifications/users/:id?project_contributions=true&period=day&order_project_contributions_by=recents` => will return `project_contributions` (which is a list of project_ids and counts per project that the user (with id `:id`) has most recently to. <br/>
 
 #### Authorization Policy for `/classifications/users/:id`
 Fairly simple authorization, the querying user either has to be a <br/>
