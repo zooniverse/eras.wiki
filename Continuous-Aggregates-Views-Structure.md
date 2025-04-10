@@ -1,3 +1,7 @@
+ERAS utilizes Continuous aggregates which are materialized views bucketed by time in order to optimize some of it's queries. Continuous aggregates can be queried similarly as a postgres table. 
+
+Listed below are our current continuous aggregates and its structures. 
+
 ## daily_classification_count
 
 | Column Name        | Type           | Description  |
