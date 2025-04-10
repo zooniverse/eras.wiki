@@ -81,7 +81,7 @@ This continuous aggregate records for each day how many total classifications ha
 | user_group_id | integer | 
 | project_id | integer | 
 | classification_count | integer | 
-| total_session_time | float (in seconds | 
+| total_session_time | float (in seconds) | 
 
 ## daily_group_classification_count_and_time_per_workflow
 This continuous aggregate records for each day how many total classifications have been done for that day for a specific user group for a specific workflow and how long those classifications take . (Day is in UTC)
@@ -92,7 +92,7 @@ This continuous aggregate records for each day how many total classifications ha
 | user_group_id | integer | 
 | workflow_id | integer | 
 | classification_count | integer | 
-| total_session_time | float | |
+| total_session_time | float (in seconds) | 
 
 
 ## daily_group_classification_count_and_time_per_user
